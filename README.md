@@ -1,7 +1,9 @@
 # Orin 上的千问聊天
 
 <!-- qwen-public-link -->
-[打开中文聊天页](https://e0803dc6966ed1.app.lhr.life/)
+[打开中文聊天页](https://dfe58fe1ed9fb4.app.lhr.life/)
+
+公网地址会变化，收藏此仓库即可找到更新后的入口。
 <!-- /qwen-public-link -->
 
 访客用户名为 `guest`。请向分享者单独获取访问码。
