@@ -1,7 +1,7 @@
 # Orin 上的千问聊天
 
 <!-- qwen-public-link -->
-[打开中文聊天页](https://025db0dfef5dcf.app.lhr.life/)
+[打开中文聊天页](https://a8dfc16519b8d6.app.lhr.life/)
 
 公网地址会变化，收藏此仓库即可找到更新后的入口。
 <!-- /qwen-public-link -->
